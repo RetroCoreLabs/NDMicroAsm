@@ -30,7 +30,7 @@ param(
 $ErrorActionPreference = 'Stop'
 $src = Split-Path -Parent $PSScriptRoot
 $microcode = Join-Path $src 'NDMicroAsm\microcode'
-$exe = Join-Path $src "NDMicroAsm\bin\$Configuration\net10.0\ndmicroasm.exe"
+$exe = Join-Path $src "NDMicroAsm\bin\$Configuration\net11.0\ndmicroasm.exe"
 
 if (-not (Test-Path $exe)) {
     dotnet build (Join-Path $src 'NDMicroAsm\NDMicroAsm.csproj') -c $Configuration -nodeReuse:false
